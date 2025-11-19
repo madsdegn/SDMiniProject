@@ -1,8 +1,10 @@
-// Part 4 of Portfolio 3
+// SD Portfolio 3
 // Mads Degn & Daniel Holst Pedersen
 // 20/11-25
+
 // Graph Transformation: Constructs a metagraph where vertices are the independent sets from Part 3
 // Edge weights represent inter-group dependencies (students combining modules across groups)
+
 package com.example;
 
 import java.util.ArrayList;

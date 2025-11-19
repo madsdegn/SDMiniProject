@@ -1,7 +1,10 @@
-// Part 1 of Portfolio 3
+// SD Portfolio 3
 // Mads Degn & Daniel Holst Pedersen
 // 20/11-25
-// Graph Construction: Reads student combination data and builds bidirectional adjacency list representation
+
+// Graph Construction: Reads student combination data and builds bidirectional adjacency 
+// list representation
+
 package com.example;
 
 public class Part1 {

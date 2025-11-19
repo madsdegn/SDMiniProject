@@ -1,8 +1,10 @@
-// Part 3 of Portfolio 3
+// SD Portfolio 3
 // Mads Degn & Daniel Holst Pedersen
 // 20/11-25
+
 // Graph Coloring via Greedy Independent Set Algorithm: Partitions subjects into groups
 // with no internal edges (no student combinations), enabling parallel scheduling
+
 package com.example;
 
 import java.util.ArrayList;

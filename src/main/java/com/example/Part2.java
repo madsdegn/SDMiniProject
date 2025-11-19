@@ -1,8 +1,10 @@
-// Part 2 of Portfolio 3
+// SD Portfolio 3
 // Mads Degn & Daniel Holst Pedersen
 // 20/11-25
+
 // Graph Connectivity Analysis: Determines if the graph is connected and identifies components.
 // Algorithm: Breadth-first search for reachability analysis - Time Complexity: O(V + E).
+
 package com.example;
 
 import java.util.Set;
